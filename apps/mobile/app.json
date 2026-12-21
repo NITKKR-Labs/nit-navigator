@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Navigator",
+    "slug": "nit-navigator",
+    "scheme": "navigator",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.ac.nitkkr.navigator"
+    },
+    "android": {
+      "package": "in.ac.nitkkr.navigator",
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Navigator uses the camera to scan classroom attendance QR codes, event check-in codes and notice verification codes.",
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-notifications",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Navigator needs your photos to attach pictures to marketplace and lost-and-found listings and to set your profile photo."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

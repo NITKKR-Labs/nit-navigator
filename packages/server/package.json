@@ -1,0 +1,32 @@
+{
+  "name": "@nav/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Server-only shared code for the API and worker: env, crypto and signing, storage, AI, push, PDFs, notifications.",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1154.0",
+    "@aws-sdk/s3-request-presigner": "^3.1154.0",
+    "@nav/contracts": "workspace:*",
+    "@nav/core": "workspace:*",
+    "@nav/db": "workspace:*",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^17.0.0",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
+    "unpdf": "^1.9.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6"
+  }
+}

@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/*
+ * Navigator design tokens (shared with the mobile app).
+ * Raw values live in --nav-* custom properties so light/dark can swap at runtime;
+ * the @theme block below maps them onto Tailwind utilities (bg-surface, text-muted, border-border …).
+ */
+:root {
+  --nav-brand: #2f4be0;
+  --nav-brand-ink: #0b1430;
+  --nav-accent: #f5a524;
+  --nav-success: #16a34a;
+  --nav-warning: #d97706;
+  --nav-danger: #dc2626;
+
+  --nav-bg: #f6f7fb;
+  --nav-surface: #ffffff;
+  --nav-border: #e4e7f0;
+  --nav-text: #0b1430;
+  --nav-muted: #5b6478;
+
+  /* Brand used as text on the current surface (cobalt is too dark on the dark surface). */
+  --nav-brand-text: #2f4be0;
+  --nav-sidebar: #0b1430;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nav-bg: #0a0f1e;
+    --nav-surface: #121a2e;
+    --nav-border: #222b45;
+    --nav-text: #e8ecf7;
+    --nav-muted: #93a0bd;
+    --nav-brand-text: #8fa0ff;
+    --nav-sidebar: #070b17;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-brand: var(--nav-brand);
+  --color-brand-ink: var(--nav-brand-ink);
+  --color-brand-text: var(--nav-brand-text);
+  --color-accent: var(--nav-accent);
+  --color-success: var(--nav-success);
+  --color-warning: var(--nav-warning);
+  --color-danger: var(--nav-danger);
+  --color-bg: var(--nav-bg);
+  --color-surface: var(--nav-surface);
+  --color-border: var(--nav-border);
+  --color-fg: var(--nav-text);
+  --color-muted: var(--nav-muted);
+  --color-sidebar: var(--nav-sidebar);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius-card: 10px;
+  --radius-control: 8px;
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--nav-border);
+  }
+  html {
+    font-feature-settings: "cv11", "ss01";
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background: var(--nav-bg);
+    color: var(--nav-text);
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  :focus-visible {
+    outline: 2px solid var(--nav-brand-text);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--nav-accent) 40%, transparent);
+  }
+  input[type="number"]::-webkit-inner-spin-button {
+    opacity: 0.4;
+  }
+}
+
+/* Markdown preview in the notice composer and detail views. */
+.prose-nav {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.prose-nav > * + * {
+  margin-top: 0.7em;
+}
+.prose-nav h1 {
+  font-size: 1.35rem;
+  font-weight: 650;
+}
+.prose-nav h2 {
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+.prose-nav h3 {
+  font-size: 1rem;
+  font-weight: 650;
+}
+.prose-nav ul {
+  list-style: disc;
+  padding-left: 1.3rem;
+}
+.prose-nav ol {
+  list-style: decimal;
+  padding-left: 1.3rem;
+}
+.prose-nav a {
+  color: var(--nav-brand-text);
+  text-decoration: underline;
+}
+.prose-nav code {
+  font-size: 0.85em;
+  padding: 0.1em 0.3em;
+  border-radius: 4px;
+  background: color-mix(in oklab, var(--nav-muted) 15%, transparent);
+}
+.prose-nav blockquote {
+  border-left: 3px solid var(--nav-accent);
+  padding-left: 0.8rem;
+  color: var(--nav-muted);
+}
+.prose-nav table {
+  border-collapse: collapse;
+}
+.prose-nav th,
+.prose-nav td {
+  border: 1px solid var(--nav-border);
+  padding: 0.25rem 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes nav-slide-in {
+  from {
+    transform: translateX(16px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes nav-pop {
+  from {
+    transform: translateY(6px) scale(0.98);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.anim-drawer {
+  animation: nav-slide-in 160ms ease-out;
+}
+.anim-pop {
+  animation: nav-pop 140ms ease-out;
+}

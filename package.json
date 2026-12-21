@@ -1,0 +1,29 @@
+{
+  "name": "nit-navigator",
+  "private": true,
+  "version": "0.1.0",
+  "description": "NIT Navigator \u2014 the college companion for NIT Kurukshetra",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "turbo run dev --parallel --filter=@nav/api --filter=@nav/worker --filter=@nav/admin",
+    "dev:mobile": "pnpm --filter @nav/mobile start",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test --concurrency=1",
+    "lint": "turbo run lint",
+    "db:generate": "pnpm --filter @nav/db generate",
+    "db:migrate": "pnpm --filter @nav/db migrate",
+    "db:seed": "pnpm --filter @nav/api seed",
+    "db:reset": "pnpm --filter @nav/db reset && pnpm --filter @nav/api seed"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "turbo": "^2.5.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
