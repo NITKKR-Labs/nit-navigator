@@ -1,5 +1,9 @@
 # NIT Navigator
 
+**[Open the interactive demo](https://nitkkr-navigator.pages.dev/)** · [Demo guide](apps/demo/README.md) · No sign-in required
+
+Try **Request document → Submit request → Review as staff → Approve**. Switch back to **Student** and open **Requests** to see the result. The demo keeps changes in your browser tab and uses the project's [shared calculation and approval logic](packages/core/src).
+
 Students can check their timetable, plan attendance and request documents. Faculty can record attendance, enter marks and share signed notices. Staff manage placements, approvals and hostel services through a separate console.
 
 An independent student project from [NITKKR Labs](https://github.com/NITKKR-Labs). The demo uses fictional people, student records and policies. It has no official affiliation with NIT Kurukshetra.
@@ -10,6 +14,7 @@ An independent student project from [NITKKR Labs](https://github.com/NITKKR-Labs
 
 ```
 apps/
+  demo/     Standalone browser demo with sample data
   mobile/   Expo app (Android, iOS, web) for students and faculty
   admin/    Next.js console for staff
   api/      Hono HTTP + WebSocket API (195 endpoints)

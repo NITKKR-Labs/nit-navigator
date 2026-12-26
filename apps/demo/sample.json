@@ -1,0 +1,754 @@
+{
+  "courses": [
+    {
+      "code": "CS-401",
+      "name": "Compiler Design",
+      "held": 38,
+      "attended": 32,
+      "minPct": 75,
+      "credits": 4
+    },
+    {
+      "code": "CS-403",
+      "name": "Machine Learning",
+      "held": 38,
+      "attended": 33,
+      "minPct": 75,
+      "credits": 4
+    },
+    {
+      "code": "CS-405",
+      "name": "Cloud Computing",
+      "held": 24,
+      "attended": 22,
+      "minPct": 75,
+      "credits": 3
+    },
+    {
+      "code": "CS-407",
+      "name": "Information Security",
+      "held": 24,
+      "attended": 21,
+      "minPct": 75,
+      "credits": 3
+    },
+    {
+      "code": "CS-409",
+      "name": "Machine Learning Lab",
+      "held": 12,
+      "attended": 11,
+      "minPct": 75,
+      "credits": 1.5
+    },
+    {
+      "code": "HS-401",
+      "name": "Engineering Economics",
+      "held": 26,
+      "attended": 17,
+      "minPct": 75,
+      "credits": 3
+    }
+  ],
+  "week": [
+    [
+      {
+        "code": "CS-401",
+        "kind": "lecture",
+        "room": "LHC-101",
+        "building": "Lecture Hall Complex",
+        "faculty": "Prof. Rajesh Khanna",
+        "start": "09:00",
+        "end": "09:50"
+      },
+      {
+        "code": "CS-403",
+        "kind": "lecture",
+        "room": "LHC-101",
+        "building": "Lecture Hall Complex",
+        "faculty": "Dr. Ankit Sharma",
+        "start": "10:00",
+        "end": "10:50"
+      },
+      {
+        "code": "HS-401",
+        "kind": "lecture",
+        "room": "LHC-101",
+        "building": "Lecture Hall Complex",
+        "faculty": "Dr. Shalini Gupta",
+        "start": "12:00",
+        "end": "12:50"
+      }
+    ],
+    [
+      {
+        "code": "CS-403",
+        "kind": "lecture",
+        "room": "AB1-201",
+        "building": "Academic Block 1",
+        "faculty": "Dr. Ankit Sharma",
+        "start": "09:00",
+        "end": "09:50"
+      },
+      {
+        "code": "CS-405",
+        "kind": "lecture",
+        "room": "AB1-201",
+        "building": "Academic Block 1",
+        "faculty": "Dr. Shalini Gupta",
+        "start": "11:00",
+        "end": "11:50"
+      },
+      {
+        "code": "CS-409",
+        "kind": "lab",
+        "room": "CC-1",
+        "building": "Computer Centre",
+        "faculty": "Dr. Ankit Sharma",
+        "start": "14:00",
+        "end": "16:50"
+      }
+    ],
+    [
+      {
+        "code": "CS-407",
+        "kind": "lecture",
+        "room": "AB1-201",
+        "building": "Academic Block 1",
+        "faculty": "Dr. Ankit Sharma",
+        "start": "09:00",
+        "end": "09:50"
+      },
+      {
+        "code": "CS-401",
+        "kind": "lecture",
+        "room": "LHC-101",
+        "building": "Lecture Hall Complex",
+        "faculty": "Prof. Rajesh Khanna",
+        "start": "11:00",
+        "end": "11:50"
+      }
+    ],
+    [
+      {
+        "code": "CS-405",
+        "kind": "lecture",
+        "room": "AB1-201",
+        "building": "Academic Block 1",
+        "faculty": "Dr. Shalini Gupta",
+        "start": "10:00",
+        "end": "10:50"
+      },
+      {
+        "code": "CS-403",
+        "kind": "lecture",
+        "room": "LHC-101",
+        "building": "Lecture Hall Complex",
+        "faculty": "Dr. Ankit Sharma",
+        "start": "12:00",
+        "end": "12:50"
+      },
+      {
+        "code": "HS-401",
+        "kind": "lecture",
+        "room": "LHC-101",
+        "building": "Lecture Hall Complex",
+        "faculty": "Dr. Shalini Gupta",
+        "start": "15:00",
+        "end": "15:50"
+      }
+    ],
+    [
+      {
+        "code": "CS-401",
+        "kind": "tutorial",
+        "room": "LHC-101",
+        "building": "Lecture Hall Complex",
+        "faculty": "Prof. Rajesh Khanna",
+        "start": "10:00",
+        "end": "10:50"
+      },
+      {
+        "code": "CS-407",
+        "kind": "lecture",
+        "room": "AB1-201",
+        "building": "Academic Block 1",
+        "faculty": "Dr. Ankit Sharma",
+        "start": "11:00",
+        "end": "11:50"
+      }
+    ],
+    [],
+    []
+  ],
+  "semesters": [
+    {
+      "semester": 5,
+      "credits": 8,
+      "sgpa": 9.5,
+      "courses": [
+        {
+          "name": "Operating Systems",
+          "code": "CS-301",
+          "credits": 4,
+          "grade": "A+",
+          "gradePoints": 10
+        },
+        {
+          "name": "Computer Networks",
+          "code": "CS-303",
+          "credits": 4,
+          "grade": "A",
+          "gradePoints": 9
+        }
+      ]
+    },
+    {
+      "semester": 6,
+      "credits": 8,
+      "sgpa": 8.5,
+      "courses": [
+        {
+          "name": "Data Structures",
+          "code": "CS-201",
+          "credits": 4,
+          "grade": "A",
+          "gradePoints": 9
+        },
+        {
+          "name": "Database Systems",
+          "code": "CS-305",
+          "credits": 4,
+          "grade": "B+",
+          "gradePoints": 8
+        }
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "title": "Google: applications open for 2027 graduates",
+      "category": "placement",
+      "body": "Google is hiring Software Engineers (University Graduate) from the 2027 batch.\n\nEligibility: B.Tech CSE and MnC, CGPA 7.5+, no active backlogs.\nApply by: in Navigator under Placement.\n\nThe online assessment is scheduled for next week in CC-1."
+    },
+    {
+      "title": "Water supply interruption on Sunday",
+      "category": "hostel",
+      "body": "Water supply in Hostel 4 will be off from 10 AM to 2 PM on Sunday for tank cleaning. Store water the night before."
+    },
+    {
+      "title": "End-semester examination schedule, Odd Semester 2026",
+      "category": "exam",
+      "body": "The end-semester examinations for all B.Tech programmes will run from 24 November to 5 December 2026.\n\n- Seating plans will be available in Navigator a week before.\n- Students below 75% attendance in a course must apply for condonation by 10 November.\n- Carry your institute ID card to every exam."
+    },
+    {
+      "title": "Project evaluation, 7th semester",
+      "category": "academic",
+      "body": "Major project mid-term evaluations will be held on 3 and 4 November in AB1-201 and AB1-202. Each team gets 15 minutes including questions. Upload your slides on the course page by 1 November."
+    },
+    {
+      "title": "Hack the Campus 2026: registrations open",
+      "category": "club",
+      "body": "Teams of up to 4. 24 hours. Problem statements from three campus startups.\n\nRSVP on the event page in Navigator. Registration closes when we hit 200 people."
+    },
+    {
+      "title": "Diwali break",
+      "category": "general",
+      "body": "The institute will remain closed from 8 to 11 November 2026 for Diwali. Classes resume on 12 November. Hostels stay open; mess timings will be announced by wardens."
+    }
+  ],
+  "events": [
+    {
+      "title": "Placement talk: cracking online assessments",
+      "category": "placement",
+      "description": "How OAs are scored, common traps, and a live mock test.",
+      "venue": "Senate Hall",
+      "time": "16:00",
+      "offset": 1
+    },
+    {
+      "title": "Guest lecture: Building systems at scale",
+      "category": "academic",
+      "description": "An engineer from industry on distributed systems, failure and the art of on-call.",
+      "venue": "Senate Hall",
+      "time": "16:00",
+      "offset": 2
+    },
+    {
+      "title": "Hack the Campus 2026",
+      "category": "technical",
+      "description": "24-hour hackathon. Teams of up to 4. Food, swag and internship interviews for winners.",
+      "venue": "Computer Centre",
+      "time": "16:00",
+      "offset": 4
+    },
+    {
+      "title": "Inter-hostel football final",
+      "category": "sports",
+      "description": "Hostel 4 vs Hostel 7. Bring your hostel colours.",
+      "venue": "Sports Complex, main ground",
+      "time": "16:00",
+      "offset": 6
+    },
+    {
+      "title": "Photo walk: Brahma Sarovar at dawn",
+      "category": "club",
+      "description": "Meet at the main gate at 5:45 AM. Bring any camera, phones welcome.",
+      "venue": "Main gate",
+      "time": "05:45",
+      "offset": 9
+    }
+  ],
+  "drives": [
+    {
+      "title": "Software Engineering Intern (Summer 2027)",
+      "kind": "internship",
+      "status": "open",
+      "ctcLpa": null,
+      "company": "Atlassian",
+      "description": "Role: Software Engineering Intern (Summer 2027)\n\nProcess: online assessment, two technical interviews, one HR round.\n\nBond: none.",
+      "applied": null,
+      "eligibility": {
+        "eligible": false,
+        "reasons": [
+          "Open to the 2028 graduating batch only"
+        ]
+      },
+      "min": 8
+    },
+    {
+      "title": "Software Engineer, University Graduate",
+      "kind": "fte",
+      "status": "open",
+      "ctcLpa": 32,
+      "company": "Google",
+      "description": "Role: Software Engineer, University Graduate\n\nProcess: online assessment, two technical interviews, one HR round.\n\nBond: none.",
+      "applied": null,
+      "eligibility": {
+        "eligible": true,
+        "reasons": []
+      },
+      "min": 7.5
+    },
+    {
+      "title": "Analyst, Engineering",
+      "kind": "fte",
+      "status": "open",
+      "ctcLpa": 24,
+      "company": "Goldman Sachs",
+      "description": "Role: Analyst, Engineering\n\nProcess: online assessment, two technical interviews, one HR round.\n\nBond: none.",
+      "applied": null,
+      "eligibility": {
+        "eligible": true,
+        "reasons": []
+      },
+      "min": 7
+    },
+    {
+      "title": "Software Engineer",
+      "kind": "fte",
+      "status": "shortlisting",
+      "ctcLpa": 45,
+      "company": "Microsoft",
+      "description": "Role: Software Engineer\n\nProcess: online assessment, two technical interviews, one HR round.\n\nBond: none.",
+      "applied": "shortlisted",
+      "eligibility": {
+        "eligible": true,
+        "reasons": []
+      },
+      "min": 7
+    },
+    {
+      "title": "Analyst",
+      "kind": "fte",
+      "status": "completed",
+      "ctcLpa": 7.6,
+      "company": "Deloitte",
+      "description": "Role: Analyst\n\nProcess: online assessment, two technical interviews, one HR round.\n\nBond: none.",
+      "applied": null,
+      "eligibility": {
+        "eligible": true,
+        "reasons": []
+      },
+      "min": 6.5
+    }
+  ],
+  "types": [
+    {
+      "code": "bonafide",
+      "name": "Bonafide certificate",
+      "description": "Proof that you are a current student, for banks, passports, scholarships or visas.",
+      "approvalChain": [
+        {
+          "role": "dept_admin",
+          "scope": "own_department"
+        }
+      ],
+      "fields": [
+        {
+          "id": "purpose",
+          "type": "choice",
+          "label": "Purpose",
+          "options": [
+            "Bank account",
+            "Passport",
+            "Scholarship",
+            "Visa",
+            "Internship",
+            "Other"
+          ],
+          "required": true
+        },
+        {
+          "id": "details",
+          "type": "long",
+          "label": "Anything the office should know",
+          "required": false
+        }
+      ],
+      "slaDays": 2
+    },
+    {
+      "code": "character",
+      "name": "Character certificate",
+      "description": "For higher studies and job applications.",
+      "approvalChain": [
+        {
+          "role": "dept_admin",
+          "scope": "own_department"
+        }
+      ],
+      "fields": [
+        {
+          "id": "purpose",
+          "type": "text",
+          "label": "Purpose",
+          "required": true
+        }
+      ],
+      "slaDays": 3
+    },
+    {
+      "code": "hostel_leave",
+      "name": "Hostel leave",
+      "description": "Overnight leave from the hostel.",
+      "approvalChain": [
+        {
+          "role": "hostel_warden",
+          "scope": "institute"
+        }
+      ],
+      "fields": [
+        {
+          "id": "from",
+          "type": "date",
+          "label": "Leaving on",
+          "required": true
+        },
+        {
+          "id": "to",
+          "type": "date",
+          "label": "Returning on",
+          "required": true
+        },
+        {
+          "id": "address",
+          "type": "long",
+          "label": "Where you'll be",
+          "required": true
+        }
+      ],
+      "slaDays": 1
+    },
+    {
+      "code": "noc_internship",
+      "name": "NOC for internship",
+      "description": "No-objection certificate for an internship during the semester or vacation.",
+      "approvalChain": [
+        {
+          "role": "faculty",
+          "scope": "own_department"
+        },
+        {
+          "role": "dept_admin",
+          "scope": "own_department"
+        }
+      ],
+      "fields": [
+        {
+          "id": "company",
+          "type": "text",
+          "label": "Company",
+          "required": true
+        },
+        {
+          "id": "from",
+          "type": "date",
+          "label": "Start date",
+          "required": true
+        },
+        {
+          "id": "to",
+          "type": "date",
+          "label": "End date",
+          "required": true
+        },
+        {
+          "id": "mode",
+          "type": "choice",
+          "label": "Mode",
+          "options": [
+            "On-site",
+            "Remote",
+            "Hybrid"
+          ],
+          "required": true
+        }
+      ],
+      "slaDays": 4
+    }
+  ],
+  "policies": [
+    {
+      "title": "Attendance policy (B.Tech)",
+      "content": "Students must attend at least 75% of the classes held in each course, counting lectures, tutorials and labs separately for each course.\n\nStudents below 75% are not allowed to sit the end-semester examination in that course unless the attendance is condoned.\n\nCondonation of up to 10% (that is, down to 65%) may be granted by the Head of Department for medical reasons or institute-approved activities such as sports events, cultural fests or conferences, on production of documents. Apply through the department office before the condonation deadline announced each semester.\n\nLate arrivals of more than 10 minutes may be marked absent at the instructor's discretion."
+    },
+    {
+      "title": "Grading and CGPA",
+      "content": "Grades are awarded on a 10-point scale: A+ (10), A (9), B+ (8), B (7), C+ (6), C (5), D (4) and F (0). I (incomplete) and AB (absent) carry zero points until cleared.\n\nSGPA is the credit-weighted average of grade points in a semester. CGPA is the credit-weighted average over all semesters. A course with an F grade is a backlog until it is cleared in a supplementary or repeat examination.\n\nTo convert CGPA to percentage for external applications, use the formula issued by the institute in your transcript; Navigator does not do this conversion."
+    },
+    {
+      "title": "Placement policy summary",
+      "content": "Every student may hold at most one full-time offer through the Training & Placement Cell. Students who accept an offer are not allowed to sit for further drives, except dream companies notified by the cell offering at least 1.5 times the CTC of the offer held.\n\nEligibility (CGPA cut-off, branches, backlogs) is set by each company and checked by Navigator when you apply. Missing a shortlisted round without informing the cell 24 hours in advance can lead to debarment from the next two drives.\n\nInternship offers do not count towards the one-offer rule."
+    },
+    {
+      "title": "Library rules",
+      "content": "The Central Library is open 8 AM to 10 PM on working days, and till midnight during examination weeks. Students can borrow up to 4 books for 14 days. Overdue fines are Rs 2 per book per day. The digital library gives off-campus access to IEEE, ACM and Springer through the institute VPN."
+    },
+    {
+      "title": "Hostel rules: leave and visitors",
+      "content": "Students leaving the hostel overnight must apply for hostel leave in Navigator before leaving. Gates close at 11 PM. Visitors are allowed in the visitors' room between 9 AM and 7 PM with ID. Cooking appliances and extension boards without fuses are not allowed in rooms."
+    }
+  ],
+  "meals": [
+    {
+      "meal": "breakfast",
+      "items": [
+        "Puri sabzi",
+        "Halwa",
+        "Tea"
+      ]
+    },
+    {
+      "meal": "lunch",
+      "items": [
+        "Veg biryani",
+        "Raita",
+        "Salad"
+      ]
+    },
+    {
+      "meal": "snacks",
+      "items": [
+        "Pakode",
+        "Tea"
+      ]
+    },
+    {
+      "meal": "dinner",
+      "items": [
+        "Mushroom masala",
+        "Dal tadka",
+        "Roti"
+      ]
+    },
+    {
+      "meal": "breakfast",
+      "items": [
+        "Aloo paratha",
+        "Curd",
+        "Tea"
+      ]
+    },
+    {
+      "meal": "lunch",
+      "items": [
+        "Rajma",
+        "Rice",
+        "Roti",
+        "Salad"
+      ]
+    },
+    {
+      "meal": "snacks",
+      "items": [
+        "Samosa",
+        "Tea"
+      ]
+    },
+    {
+      "meal": "dinner",
+      "items": [
+        "Paneer bhurji",
+        "Dal",
+        "Roti",
+        "Rice"
+      ]
+    },
+    {
+      "meal": "breakfast",
+      "items": [
+        "Poha",
+        "Jalebi",
+        "Milk"
+      ]
+    },
+    {
+      "meal": "lunch",
+      "items": [
+        "Kadhi pakoda",
+        "Rice",
+        "Roti"
+      ]
+    },
+    {
+      "meal": "snacks",
+      "items": [
+        "Bread pakoda",
+        "Tea"
+      ]
+    },
+    {
+      "meal": "dinner",
+      "items": [
+        "Egg curry / Matar paneer",
+        "Rice",
+        "Roti"
+      ]
+    },
+    {
+      "meal": "breakfast",
+      "items": [
+        "Idli",
+        "Sambar",
+        "Coffee"
+      ]
+    },
+    {
+      "meal": "lunch",
+      "items": [
+        "Dal makhani",
+        "Jeera rice",
+        "Roti"
+      ]
+    },
+    {
+      "meal": "snacks",
+      "items": [
+        "Maggi",
+        "Coffee"
+      ]
+    },
+    {
+      "meal": "dinner",
+      "items": [
+        "Aloo gobi",
+        "Dal fry",
+        "Roti"
+      ]
+    },
+    {
+      "meal": "breakfast",
+      "items": [
+        "Bread omelette",
+        "Banana",
+        "Tea"
+      ]
+    },
+    {
+      "meal": "lunch",
+      "items": [
+        "Chole",
+        "Rice",
+        "Roti",
+        "Raita"
+      ]
+    },
+    {
+      "meal": "snacks",
+      "items": [
+        "Pav bhaji"
+      ]
+    },
+    {
+      "meal": "dinner",
+      "items": [
+        "Chicken curry / Shahi paneer",
+        "Rice",
+        "Roti"
+      ]
+    },
+    {
+      "meal": "breakfast",
+      "items": [
+        "Chole bhature",
+        "Lassi"
+      ]
+    },
+    {
+      "meal": "lunch",
+      "items": [
+        "Mix veg",
+        "Dal",
+        "Rice",
+        "Roti"
+      ]
+    },
+    {
+      "meal": "snacks",
+      "items": [
+        "Aloo tikki",
+        "Tea"
+      ]
+    },
+    {
+      "meal": "dinner",
+      "items": [
+        "Malai kofta",
+        "Dal",
+        "Roti",
+        "Kheer"
+      ]
+    },
+    {
+      "meal": "breakfast",
+      "items": [
+        "Upma",
+        "Boiled eggs",
+        "Tea"
+      ]
+    },
+    {
+      "meal": "lunch",
+      "items": [
+        "Paneer butter masala",
+        "Naan",
+        "Rice"
+      ]
+    },
+    {
+      "meal": "snacks",
+      "items": [
+        "Sandwich",
+        "Coffee"
+      ]
+    },
+    {
+      "meal": "dinner",
+      "items": [
+        "Kadhai paneer",
+        "Rice",
+        "Roti"
+      ]
+    }
+  ]
+}
